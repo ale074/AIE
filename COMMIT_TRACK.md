@@ -44,11 +44,57 @@ test(preprocessing): add unit tests for normalization
 
 ### 2025-10-18
 
+#### docs(linear-algebra): enhance README with comprehensive content
+
+**Tipo**: `docs` (documentación)  
+**Scope**: `linear-algebra`  
+**Fecha**: 2025-10-18  
+**Commit**: `5692f0c`
+
+**Cambios realizados**:
+- 📚 Expansión completa del README del módulo de álgebra lineal
+- 📝 Añadidas 3 tareas prácticas con referencias de línea y objetivos claros
+- 🎯 Agregados 4 ejercicios adicionales opcionales
+- ❓ Nueva sección de preguntas frecuentes (FAQ)
+- 🎨 Sección de principios de código aplicados
+- 📊 Checklist de dominio para validar aprendizaje
+- 💬 Notas del instructor con tips y errores comunes
+
+**Archivos modificados**:
+- `basic_concepts/linear_algebra/README.md` (284 inserciones, 20 eliminaciones)
+
+**Mejoras de contenido**:
+- Mejor organización de objetivos de aprendizaje con checkboxes
+- Estructura progresiva clara: 4 partes del fundamentos a aplicaciones avanzadas
+- Ejemplos prácticos con cálculos reales para verificar
+- Conexión explícita entre NumPy, TensorFlow y PyTorch
+- Sección extendida de recursos con libros y herramientas interactivas
+- Flujo de aprendizaje recomendado con estimaciones de tiempo
+
+**Principios aplicados**:
+- **Clean Code**: Estructura clara y flujo lógico
+- **Documentación educativa**: Enfoque en comprensión, no solo referencia
+- **Progresión pedagógica**: De simple a complejo, construyendo conceptos
+- **Contexto real**: Ejemplos con datos de clientes, no arrays abstractos
+
+**Impacto**:
+- Mejora significativa en la experiencia de aprendizaje
+- Guía clara de qué aprender y cómo validar el dominio
+- Reducción de confusión común sobre shapes y operadores
+- Conexión explícita con aplicaciones de ML/DL
+
+**Referencias**:
+- Estándares aplicados según `CODING_STANDARDS.md`
+- Contenido alineado con `vectors_and_matrices.py`
+
+---
+
 #### feat(project): initialize AI Engineer learning path structure
 
 **Tipo**: `feat` (nueva funcionalidad)  
 **Scope**: `project`  
-**Fecha**: 2025-10-18
+**Fecha**: 2025-10-18  
+**Commit**: `495639d`
 
 **Cambios realizados**:
 - ✨ Creación de estructura completa del proyecto
@@ -99,7 +145,7 @@ test(preprocessing): add unit tests for normalization
 |------------|----------|---------------------|
 | feat       | 1        | 2025-10-18          |
 | fix        | 0        | -                   |
-| docs       | 0        | -                   |
+| docs       | 1        | 2025-10-18          |
 | refactor   | 0        | -                   |
 | test       | 0        | -                   |
 
@@ -108,7 +154,7 @@ test(preprocessing): add unit tests for normalization
 | Área             | Commits | Estado        |
 |------------------|---------|---------------|
 | Project Setup    | 1       | ✅ Completo   |
-| Linear Algebra   | 0       | 🔄 En curso   |
+| Linear Algebra   | 1       | 🔄 En curso   |
 | Machine Learning | 0       | 📋 Planeado   |
 | Deep Learning    | 0       | 📋 Planeado   |
 | NLP              | 0       | 📋 Planeado   |
