@@ -1,0 +1,28 @@
+# Dependencias básicas para AI Engineer Learning Path
+# Instalar con: pip install -r requirements.txt
+
+# Computación numérica y álgebra lineal
+numpy>=1.24.0
+
+# Manipulación y análisis de datos
+pandas>=2.0.0
+
+# Visualización
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Machine Learning clásico
+scikit-learn>=1.3.0
+
+# Deep Learning (descomentar según necesites)
+# tensorflow>=2.13.0
+# torch>=2.0.0
+# torchvision>=0.15.0
+
+# Jupyter para experimentación interactiva
+jupyter>=1.0.0
+ipython>=8.12.0
+
+# Utilidades adicionales
+scipy>=1.11.0
+
